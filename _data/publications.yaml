@@ -3134,7 +3134,7 @@
    type: conference
    year: 2022
    website: https://wikihow-hierarchy.github.io/
-   url: https://www.cis.upenn.edu/~ccb/publications/wikihow-hierarchies.pdf
+   url: https://www.cis.upenn.edu/~ccb/publications/zhou-2022-wikihow-hierarchies.pdf
    page_count: 14
    id: wikihow-hierarchies
    doi: 10.18653/v1/2022.acl-long.214
@@ -3306,7 +3306,7 @@
    venue: EMNLP
    type: paper
    year: 2021
-   url: https://www.cis.upenn.edu/~ccb/publications/wikily-supervised-translation.pdf
+   url: https://www.cis.upenn.edu/~ccb/publications/rasooli-2021-wikily-supervised-translation.pdf
    page_count: 16
    id: wikily-supervised-translation
    doi: 10.18653/v1/2021.emnlp-main.124
@@ -3319,7 +3319,7 @@
         author={Rasooli, Mohammad Sadegh and Callison-Burch, Chris and Wijaya, Derry Tanti},
         booktitle={Proceedings of The 2021 Conference on Empirical Methods In Natural Language Proceedings (EMNLP)},
         year={2021},
-        url={http://www.cis.upenn.edu/~ccb/publications/wikily-supervised-translation.pdf}
+        url={http://www.cis.upenn.edu/~ccb/publications/rasooli-2021-wikily-supervised-translation.pdf}
       }
 -
    title: Visual Goal-Step Inference using wikiHow
@@ -7324,7 +7324,7 @@
    venue: ACL Workshop on Automatic Summarization for Different Genres, Media, and Languages
    type: workshop
    year: 2011
-   url: https://www.cis.upenn.edu/~ccb/publications/wikitopics-what-is-popular-on-wikipedia-and-why.pdf
+   url: https://www.cis.upenn.edu/~ccb/publications/ahn-2011-wikitopics-what-is-popular-on-wikipedia-and-why.pdf
    page_count: 8
    id: wikitopics-what-is-popular-on-wikipedia-and-why
    doi: 10.18653/v1/W11-0505
